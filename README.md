@@ -9,3 +9,6 @@ This project was developed for the **3D Printing** course to demonstrate the cap
 *   **Realistic Motion:** Uses a crankshaft and linkage system to simulate wing articulation.
 *   **Tool-less Assembly:** Designed with snap-fit joints and press-fit pins where possible.
 *   **Print-Optimized:** All parts are oriented to minimize the need for support material and maximize part strength.
+
+## Resources
+*   **Source of inspiration:** https://thangs.com/designer/InvenDev/3d-model/Sparrow%20-%20Build%20Kit-1512811
